@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-rich: #0b1329;
+  --color-brand-navy: #1c2541;
+  --color-brand-royal: #3a506b;
+  --color-brand-cream: #faf9f6;
+  --color-brand-gold: #d4af37;
+  --color-gold-hover: #c59f2a;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Lightsome Private Academy",
+  "description": "A prestigious, modern, and tech-forward school website experience for Lightsome Private Academy, featuring an interactive bento grid academic explorer, parent portal dashboard, dynamic gallery, calendar, and digital enrollment system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
